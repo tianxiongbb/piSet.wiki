@@ -22,3 +22,8 @@ RECON          version: 1.08
 TRF            version: 4.04  
 nseg           version: none  
 rmblast        version: 2.6.0  
+
+## Software needed to be install by users
+htseq-count    tested version: 0.9.1  
+miRDeep2       tested version: 2.0.0.8  
+cutadapt       tested version: 1.15  
